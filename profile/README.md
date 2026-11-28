@@ -19,12 +19,11 @@ Our DNA: **break the mold, experiment in public**. We intentionally choose uncon
 | Project | What it does | Status |
 | :------ | :----------- | :----- |
 | **[AmritaCore](https://github.com/AmritaBot/AmritaCore)** | High‑performance Agent runtime core — pluggable, event‑driven, lightweight, and concurrent‑first | **✅ Production‑ready** |
-| **[AmritaSense](https://github.com/AmritaBot/AmritaSense)** | General‑purpose workflow orchestration engine — the **support library and runtime for Core**. ISA‑based, with native `GOTO`/`CALL`, `PointerVector` addressing, and async interrupt | **✅ Available** |
-| **[AmritaBot](https://github.com/AmritaBot/AmritaBot)** | Full‑stack LLM Agent chatbot (built on NoneBot2) — WebUI, multi‑adapter, permission system | **🚧 Usable, but no i18n** (by design: it’s our **tech experimentation platform**, keeping the core lean and fast‑iterating) |
-| **AtomInline** | Universal Agent CLI built on AmritaCore — lightweight, scriptable, and designed for seamless integration into existing dev toolchains | 🚧 Under development |
-| AmritaBase | Lightweight LLM infrastructure — a simpler alternative to LangChain (vector, memory, tool abstractions) | 🚧 Under development |
+| **[AmritaSense](https://github.com/AmritaBot/AmritaSense)** | General‑purpose workflow orchestration engine — the **support library and runtime for Core**. ISA‑based, with native `GOTO`/`CALL`, `PointerVector` addressing, and async interrupt | **✅ Production‑ready** |
+| **[AmritaBot](https://github.com/AmritaBot/AmritaBot)** | Full‑stack Agentic Bot (built on NoneBot2 & AmritaCore) — WebUI, platform abstraction, permission system, MCP & plugin ecosystem | **🔧 Back on main track — undergoing modernization refactor** |
+| **[AmritaGO](https://github.com/AmritaBot/AmritaGO)** | Local Agent workbench (React + AmritaCore + FastAPI) with tool calling, presets, Skills, MCP & plugins — successor to the retired AtomInline and AmritaAgent | **🧪 Alpha (experimental)** |
 
-> **Why no i18n for AmritaBot?** It’s intentional. We avoid callback hell and multi‑scenario adaptation overhead, focusing instead on rapid Core iteration and real‑time error logging. It’s a **working lab**, not a polished product.
+> **Status note**: **AmritaBot** is moving back onto the main line with an ongoing modernization refactor (multi‑platform abstraction, architecture cleanup, and decoupled runtime). **AtomInline** and **AmritaAgent** have been retired; their direction now lives on in **AmritaGO**, which is in early Alpha and under rapid iteration.
 
 ---
 
@@ -34,7 +33,7 @@ We’re not building “yet another framework.” We’re exploring what Agent i
 
 - **Reject over‑abstraction** — code should be readable, not a black box of layers
 - **Accept the cost of experimentation** — some paths only reveal themselves when you walk them
-- **Anchor responsibility in humans** — AI assists, but final decisions stay with people (see [AACLP](./POLICY_OF_AIGC))
+- **Anchor responsibility in humans** — AI assists, but final decisions stay with people (see [AACLP](https://github.com/AmritaBot/AACLP))
 
 If you’re tired of “enterprise‑grade” bloat and curious about unproven but promising edges — you’ll feel at home here.
 
@@ -48,7 +47,9 @@ If you’re tired of “enterprise‑grade” bloat and curious about unproven b
 
 ---
 
-### Docs**
+### Docs
+
+- [bot.amritabot.com](https://bot.amritabot.com)
 - [core.amritabot.com](https://core.amritabot.com)
 - [sense.amritabot.com](https://sense.amritabot.com)
 
